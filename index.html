@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Landing Page</title>
+  
+  <!-- Local CSS -->
+  <link rel="stylesheet" href="./task1.css">
+  
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Task 01: Interactive Navigation Menu -->
+    <header id="main-header">
+        <a href="#" class="logo">
+            <!-- Replaced text logo with an image -->
+            <img src="https://img.icons8.com/plasticine/100/rocket.png" alt="Rocket Logo">
+        </a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Main Content Sections -->
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1>Responsive Landing Page</h1>
+                <p>A demonstration of an interactive, fixed navigation menu.</p>
+            </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>About Our Company</h2>
+            <p>We are a forward-thinking creative agency specializing in digital transformation. Our mission is to help businesses thrive in the online world by crafting beautiful, functional, and user-friendly web experiences. We believe in the power of good design and cutting-edge technology to create a lasting impact.</p>
+        </section>
+
+        <section id="services" class="content-section">
+            <h2>Our Services</h2>
+            <div class="services-container">
+                <div class="service-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Web Development</h3>
+                    <p>We build fast, responsive, and secure websites tailored to your business needs, ensuring a seamless experience on any device.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-palette"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>Our design team creates intuitive and engaging user interfaces that not only look great but are also easy to navigate.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-bullhorn"></i>
+                    <h3>Digital Marketing</h3>
+                    <p>We help you reach your target audience and grow your brand's online presence through strategic digital marketing campaigns.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section">
+            <h2>Contact Us</h2>
+            <p>Ready to start your next project? Get in touch with us today!</p>
+        </section>
+    </main>
+
+    <!-- New Footer Section -->
+    <footer id="main-footer">
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h3 class="logo-text"><span>Rocket</span>Launch</h3>
+                <p>
+                    We are dedicated to launching your ideas into the digital stratosphere. Let's build something amazing together.
+                </p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact-form">
+                <h3>Contact Us</h3>
+                <form action="#">
+                    <input type="email" name="email" class="text-input contact-input" placeholder="Your email address...">
+                    <textarea rows="4" name="message" class="text-input contact-input" placeholder="Your message..."></textarea>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i>
+                        Send
+                    </button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2024 RocketLaunch | Designed by You
+        </div>
+    </footer>
+
+    <script src="task1.js"></script>
+</body>
+</html>
